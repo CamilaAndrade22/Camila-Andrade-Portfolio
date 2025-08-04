@@ -1,0 +1,482 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #000;
+  color: #fff;
+  overflow-x: hidden;
+    transition: background 1.5s ease, color 1.5s ease;
+}
+
+header, footer, .skill, .form-contato input, .form-contato textarea, .projeto-card {
+  transition: background-color 0.5s ease, color 0.5s ease, border 0.5s ease;
+}
+
+body.tema-transicao {
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1a1a1a;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 10px rgba(255, 20, 147, 0.4);
+}
+
+nav a {
+  color: #ff69b4;
+  margin-left: 1.5rem;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #fff;
+}
+
+#typewriter {
+  font-size: 2rem;
+  color: #ff69b4;
+  margin-bottom: 1rem;
+  white-space: nowrap;
+  border-right: 2px solid #ff69b4;
+  width: fit-content;
+  overflow: hidden;
+}
+
+.botoes {
+margin-top: 10px;
+display: flex;
+justify-content: center;
+gap: 15px;
+flex-wrap: wrap;
+}
+
+.btn {
+background-color: #ff69b4;
+color: #fff;
+padding: 4px 8px;
+border-radius: 25px;
+text-decoration: none;
+font-weight: bold;
+transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color:#ff69b4;
+}
+
+ section {
+    padding: 40px 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    text-align: center;
+    }
+
+h2 {
+  font-size: 2rem;
+  color: #ff69b4;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  background-color: #1a1a1a;
+  color: #737172;
+}
+
+footer a.email-footer {
+  color: #ff69b4;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+footer a.email-footer:hover {
+  color: #ff1493;
+  text-decoration: underline;
+}
+
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.form-contato {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  max-width: 500px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+#contato {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.form-contato label {
+  font-weight: 500;
+  color: #ff69b4;
+}
+
+.form-contato input,
+.form-contato textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #1a1a1a;
+  color: #fff;
+  font-size: 1rem;
+}
+
+.form-contato input:focus,
+.form-contato textarea:focus {
+  outline: 2px solid #ff69b4;
+}
+
+.form-contato button {
+  padding: 0.75rem;
+  background-color: #ff69b4;
+  border: none;
+  color: #000;
+  font-weight: bold;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.form-contato button:hover {
+  background-color: #ff1493;
+}
+
+.intro-avatar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.intro-conteudo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.intro-avatar img {
+  max-width: 280px;
+  width: 100%;
+  height: auto;
+  animation: float 4s ease-in-out infinite;
+}
+
+#habilidades {
+  padding: 60px 20px;
+  background-color: #111;
+  text-align: center;
+  border-radius: 12px;
+  margin: 20px auto;
+}
+
+#habilidades h2 {
+  font-size: 2rem;
+  color: #ff69b4;
+  margin-bottom: 30px;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.skill {
+  background-color: #1a1a1a;
+  border: 1px solid #ff69b4;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: transform 0.3s ease;
+}
+
+.skill i {
+  font-size: 20px;
+  color: #ff69b4;
+}
+
+.skill:hover {
+  transform: scale(1.05);
+  background-color: #ff69b4;
+  color: #000;
+}
+
+.skill:hover i {
+  color: #000;
+}
+
+#topoBtn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  z-index: 999;
+  background-color: #ff69b4; /* Rosa de fundo */
+  border: none;
+  border-radius: 50%;
+  padding: 10px;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+#topoBtn svg {
+  width: 28px;
+  height: 28px;
+  stroke: #ffffff; /* Branco para a seta */
+}
+
+#topoBtn:hover {
+  transform: scale(1.1);
+}
+
+#topoBtn.show {
+  opacity: 1;
+}
+
+.projetos-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.projeto-card {
+  background-color: #1a1a1a;
+  border-radius: 10px;
+  overflow: hidden;
+  max-width: 280px; 
+  width: 100%;
+  height: 460px; 
+  border: 1px solid #ff69b4;
+  transition: transform 0.3s ease;
+  box-shadow: 0 4px 10px rgba(255, 105, 180, 0.2);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1rem;
+}
+
+.projeto-card:hover {
+  transform: scale(1.03);
+}
+
+.projeto-card img {
+  width: 100%;
+  max-height: 250px; /* Limita a altura */
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.projeto-card h3 {
+  color: #ff69b4;
+  font-size: 1.25rem;
+  margin: 1rem 0 0.5rem;
+}
+
+.projeto-card p {
+  padding: 0 1rem 1rem;
+  font-size: 0.95rem;
+  color: #ddd;
+  text-align: center;
+}
+
+ #form-contato{
+      max-width: 500px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    #contato input,
+    #contato textarea {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+
+  /* Botão tipo switch */
+.switch-tema {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 28px;
+  margin-left: 1.5rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.switch-tema input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0; left: 0;
+  right: 0; bottom: 0;
+  background-color: #ff69b4;
+  transition: .4s;
+  border-radius: 34px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 20px;
+  width: 20px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  transition: .4s;
+  border-radius: 50%;
+}
+
+input:checked + .slider {
+  background-color: #333;
+}
+
+input:checked + .slider:before {
+  transform: translateX(22px);
+}
+
+/* Tema Claro */
+body.light-theme {
+  background-color: #fff;
+  color: #000;
+}
+
+body.light-theme header,
+body.light-theme footer,
+body.light-theme .skill,
+body.light-theme .form-contato input,
+body.light-theme .form-contato textarea,
+body.light-theme .projeto-card {
+  background-color: #f2f2f2;
+  color: #000;
+}
+
+body.light-theme nav a {
+  color: #d63384;
+}
+
+body.light-theme nav a:hover {
+  color: #000;
+}
+
+body.light-theme .btn {
+  background-color: #d63384;
+  color: #fff;
+}
+
+body.light-theme .btn:hover {
+  background-color: #c2185b;
+}
+
+body.light-theme #topoBtn {
+  background-color: #d63384;
+}
+
+body.light-theme #topoBtn svg {
+  stroke: #fff;
+}
+
+body.light-theme h2,
+body.light-theme .skill i {
+  color: #d63384;
+}
+
+body.light-theme .skill:hover {
+  background-color: #d63384;
+  color: #fff;
+}
+
+body.light-theme .skill:hover i {
+  color: #fff;
+}
+
+/* Modo claro */
+body.light-theme .projeto-card p {
+  color: #333; /* Cor escura para modo claro */
+}
+
+/* Tema Claro */
+body.tema-claro {
+  background-color: #fff;
+  color: #000;
+   transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+body.tema-claro header,
+body.tema-claro footer,
+body.tema-claro .skill,
+body.tema-claro .form-contato input,
+body.tema-claro .form-contato textarea,
+body.tema-claro .projeto-card {
+  background-color: #f2f2f2;
+  color: #000;
+  border-color: #ff69b4;
+}
+
+body.tema-claro nav a {
+  color: #000;
+}
+
+body.tema-claro nav a:hover {
+  color: #ff69b4;
+}
+
+body.tema-claro .skill i {
+  color: #ff69b4;
+}
+
+
+
+
